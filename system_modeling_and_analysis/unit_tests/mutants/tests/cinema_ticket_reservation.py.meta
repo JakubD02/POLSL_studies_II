@@ -1,0 +1,1660 @@
+{
+    "exit_code_by_key": {
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_4": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_5": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_6": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_7": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_10": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_11": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_12": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_1": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_6": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_7": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_6": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_7": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_10": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_11": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_12": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_13": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_14": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_6": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_7": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_10": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_11": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_12": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_13": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_14": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_15": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_16": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_17": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_18": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_19": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_20": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_21": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_22": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_23": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_24": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_25": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_26": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_27": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_28": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_29": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_30": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_31": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_32": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_33": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_34": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_35": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_36": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_6": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1available_seats__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_6": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_7": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_10": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_11": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_12": 0,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_13": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1cancel_seat__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1total_price__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_4": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_6": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_6": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_7": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_10": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_11": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_12": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_13": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_14": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_15": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1list_screenings__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_4": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_5": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_6": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_7": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_10": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_11": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_12": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_13": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_14": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_15": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_16": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_17": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_18": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_19": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_20": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_21": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_22": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_23": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_24": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_25": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_26": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_27": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_28": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_29": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_30": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_31": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_32": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_33": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_34": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_35": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_36": 0,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_1": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_2": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_3": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_4": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_5": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_6": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_7": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_8": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_9": 1,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_10": 1
+    },
+    "hash_by_function_name": {
+        "x\u01c1Room\u01c1__post_init__": "232c48d8a141",
+        "x\u01c1Room\u01c1seat_exists": "8f168c9fcb82",
+        "x\u01c1Room\u01c1all_seats": "9aac7c0d1ce2",
+        "x\u01c1Screening\u01c1__post_init__": "7a6c42a4946f",
+        "x\u01c1Screening\u01c1is_seat_free": "5507d7d1b5f8",
+        "x\u01c1Screening\u01c1available_seats": "e729503ee6d9",
+        "x\u01c1Screening\u01c1reserve_seat": "513c75a10630",
+        "x\u01c1Screening\u01c1cancel_seat": "f37fed65858c",
+        "x\u01c1Reservation\u01c1__post_init__": "3425b869644f",
+        "x\u01c1Reservation\u01c1total_price": "9e46d59c2f29",
+        "x\u01c1CinemaSystem\u01c1__init__": "8bc852a80974",
+        "x\u01c1CinemaSystem\u01c1add_screening": "41a90f459e0c",
+        "x\u01c1CinemaSystem\u01c1get_screening": "0737d899dbd9",
+        "x\u01c1CinemaSystem\u01c1list_screenings": "f18407ba1b62",
+        "x\u01c1CinemaSystem\u01c1make_reservation": "335c8bb04d10",
+        "x\u01c1CinemaSystem\u01c1cancel_reservation": "b48c7c3745e7"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1total_price__mutmut_1": 0.047902,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_4": 0.045134,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_5": 0.05908,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_3": 0.074277,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_9": 0.053553,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_8": 0.054691,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_7": 0.050639,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_6": 0.048582,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_2": 0.040456,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_1": 0.086485,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1cancel_seat__mutmut_1": 0.092018,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1available_seats__mutmut_1": 0.042422,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_1": 0.063454,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_2": 0.043818,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_2": 0.044075,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_1": 0.051811,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_4": 0.048667,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_5": 0.050579,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_3": 0.064142,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_6": 0.047098,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_7": 0.046504,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_9": 0.03794,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_8": 0.050025,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_10": 0.043094,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_11": 0.039397,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_10": 0.034321,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_12": 0.044951,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_14": 0.040094,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_13": 0.051398,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_3": 0.041043,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_2": 0.041991,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_6": 0.046556,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_4": 0.045199,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_5": 0.056875,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_7": 0.036406,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_8": 0.048801,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_10": 0.066775,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_9": 0.123736,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_1": 0.036159,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_11": 0.037904,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_12": 0.043905,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1list_screenings__mutmut_1": 0.042009,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_13": 0.035051,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_1": 0.043606,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_2": 0.034154,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_3": 0.049013,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_5": 0.045435,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_6": 0.050219,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_7": 0.039392,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_4": 0.039345,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_8": 0.057036,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_9": 0.046398,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_11": 0.055946,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_12": 0.047652,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_13": 0.047905,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_14": 0.051082,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_15": 0.054088,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_16": 0.067455,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_10": 0.037828,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_17": 0.057691,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_18": 0.044626,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_19": 0.10434,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_20": 0.068735,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_23": 0.066201,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_22": 0.045335,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_21": 0.054265,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_26": 0.055363,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_25": 0.041763,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_24": 0.041279,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_27": 0.041916,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_28": 0.030348,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_30": 0.061024,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_29": 0.044921,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_31": 0.043479,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_32": 0.04641,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_33": 0.085197,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_35": 0.05476,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_1": 0.055303,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_36": 0.044275,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_2": 0.04706,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_1": 0.050385,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_3": 0.045874,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_2": 0.037785,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_4": 0.052718,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_6": 0.045063,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_5": 0.039719,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_1": 0.069682,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_34": 0.044925,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_3": 0.04361,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_2": 0.043137,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_5": 0.043293,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_6": 0.034479,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_4": 0.052614,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_2": 0.049243,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_7": 0.047694,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_1": 0.051305,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_4": 0.053073,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_5": 0.054771,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_3": 0.071779,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_6": 0.066894,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_9": 0.063806,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_8": 0.073082,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_7": 0.056288,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_12": 0.069753,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_15": 0.063014,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_13": 0.065669,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_11": 0.084644,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_17": 0.053409,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_16": 0.079054,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_14": 0.097199,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_10": 0.077007,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_18": 0.062418,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_19": 0.04957,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_21": 0.061501,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_20": 0.054428,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_22": 0.052274,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_24": 0.053414,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_23": 0.041869,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_27": 0.059082,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_29": 0.066279,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_30": 0.057431,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_28": 0.075429,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_26": 0.102558,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_25": 0.062511,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_32": 0.044005,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_31": 0.04148,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_34": 0.054554,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_33": 0.05401,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_1": 0.045126,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_35": 0.099388,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_3": 0.068532,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_2": 0.049391,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_6": 0.05985,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_5": 0.053669,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_8": 0.051061,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_7": 0.072396,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_4": 0.052741,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_9": 0.043243,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_10": 0.05355,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_36": 0.066299,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_11": 0.062934,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_12": 0.046422,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_13": 0.062078,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_1": 0.075919,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_3": 0.121064,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_2": 0.083566,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_5": 0.087576,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_4": 0.112214,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_15": 0.082078,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_6": 0.066438,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_14": 0.062239,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_1": 0.074119,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_3": 0.047021,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_5": 0.057809,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_4": 0.075792,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_2": 0.083268,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_6": 0.04125,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_7": 0.051014,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_9": 0.040848,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_8": 0.045795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_10": 0.044384,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_11": 0.041517,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_12": 0.038015
+    },
+    "estimated_durations_by_key": {
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1total_price__mutmut_1": 9.720900561660528e-05,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_1": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_2": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_3": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_4": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_5": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_6": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_7": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_8": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_9": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_10": 0.000163251010235399,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1cancel_seat__mutmut_1": 0.00012762501137331128,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1available_seats__mutmut_1": 0.0005385000840760767,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_1": 0.0005853760521858931,
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_2": 0.0005853760521858931,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_1": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_2": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_3": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_4": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_5": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_6": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_7": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_8": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_9": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_10": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_11": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_12": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_13": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_14": 0.0005999580607749522,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_1": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_2": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_3": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_4": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_5": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_6": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_7": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_8": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_9": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_10": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_11": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_12": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_13": 0.0005976270767860115,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1list_screenings__mutmut_1": 0.0005697908927686512,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_1": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_2": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_3": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_4": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_5": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_6": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_7": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_8": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_9": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_10": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_11": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_12": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_13": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_14": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_15": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_16": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_17": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_18": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_19": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_20": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_21": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_22": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_23": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_24": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_25": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_26": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_27": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_28": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_29": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_30": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_31": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_32": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_33": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_34": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_35": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_36": 0.0007049590931273997,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_1": 0.0007753760437481105,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_2": 0.0007753760437481105,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_1": 0.0008114601369015872,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_2": 0.0008114601369015872,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_3": 0.0008114601369015872,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_4": 0.0008114601369015872,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_5": 0.0008114601369015872,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_6": 0.0008114601369015872,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_1": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_2": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_3": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_4": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_5": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_6": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_7": 0.0009003771701827645,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_1": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_2": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_3": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_4": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_5": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_6": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_7": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_8": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_9": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_10": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_11": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_12": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_13": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_14": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_15": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_16": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_17": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_18": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_19": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_20": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_21": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_22": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_23": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_24": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_25": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_26": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_27": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_28": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_29": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_30": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_31": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_32": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_33": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_34": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_35": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_36": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_1": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_2": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_3": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_4": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_5": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_6": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_7": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_8": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_9": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_10": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_11": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_12": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_13": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_14": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_15": 0.0017487920122221112,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_1": 0.0018263760139234364,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_2": 0.0018263760139234364,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_3": 0.0018263760139234364,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_4": 0.0018263760139234364,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_5": 0.0018263760139234364,
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_6": 0.0018263760139234364,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_1": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_2": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_3": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_4": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_5": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_6": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_7": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_8": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_9": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_10": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_11": 0.0020571250934153795,
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_12": 0.0020571250934153795
+    },
+    "source_span_by_key": {
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_1": [
+            46,
+            20,
+            46,
+            24
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_2": [
+            46,
+            23,
+            46,
+            24
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_3": [
+            47,
+            18,
+            47,
+            76
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_4": [
+            47,
+            35,
+            47,
+            75
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_5": [
+            47,
+            35,
+            47,
+            75
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_6": [
+            47,
+            35,
+            47,
+            75
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_7": [
+            48,
+            29,
+            48,
+            33
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_8": [
+            48,
+            32,
+            48,
+            33
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_9": [
+            49,
+            18,
+            49,
+            81
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_10": [
+            49,
+            35,
+            49,
+            80
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_11": [
+            49,
+            35,
+            49,
+            80
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1__post_init____mutmut_12": [
+            49,
+            35,
+            49,
+            80
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_1": [
+            52,
+            15,
+            52,
+            72
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_2": [
+            52,
+            15,
+            52,
+            16
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_3": [
+            52,
+            16,
+            52,
+            23
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_4": [
+            52,
+            23,
+            52,
+            36
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_5": [
+            52,
+            41,
+            52,
+            42
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_6": [
+            52,
+            42,
+            52,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1seat_exists__mutmut_7": [
+            52,
+            50,
+            52,
+            72
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_1": [
+            55,
+            32,
+            55,
+            55
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_2": [
+            55,
+            32,
+            55,
+            55
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_3": [
+            55,
+            32,
+            55,
+            55
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_4": [
+            55,
+            32,
+            55,
+            55
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_5": [
+            55,
+            38,
+            55,
+            39
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_6": [
+            55,
+            41,
+            55,
+            54
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_7": [
+            55,
+            53,
+            55,
+            54
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_8": [
+            55,
+            65,
+            55,
+            97
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_9": [
+            55,
+            65,
+            55,
+            97
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_10": [
+            55,
+            65,
+            55,
+            97
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_11": [
+            55,
+            65,
+            55,
+            97
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_12": [
+            55,
+            71,
+            55,
+            72
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_13": [
+            55,
+            74,
+            55,
+            96
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_14": [
+            55,
+            95,
+            55,
+            96
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_1": [
+            68,
+            11,
+            68,
+            39
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_2": [
+            69,
+            18,
+            69,
+            75
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_3": [
+            70,
+            21,
+            70,
+            25
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_4": [
+            70,
+            24,
+            70,
+            25
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_5": [
+            71,
+            18,
+            71,
+            68
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_6": [
+            71,
+            40,
+            71,
+            67
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_7": [
+            71,
+            40,
+            71,
+            67
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_8": [
+            71,
+            40,
+            71,
+            67
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_9": [
+            72,
+            21,
+            72,
+            26
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_10": [
+            72,
+            25,
+            72,
+            26
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_11": [
+            73,
+            18,
+            73,
+            72
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_12": [
+            73,
+            40,
+            73,
+            71
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_13": [
+            73,
+            40,
+            73,
+            71
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_14": [
+            73,
+            40,
+            73,
+            71
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_15": [
+            74,
+            26,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_16": [
+            74,
+            29,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_17": [
+            74,
+            29,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_18": [
+            74,
+            29,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_19": [
+            74,
+            29,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_20": [
+            74,
+            29,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_21": [
+            74,
+            29,
+            74,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_22": [
+            74,
+            38,
+            74,
+            42
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_23": [
+            74,
+            44,
+            74,
+            45
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_24": [
+            74,
+            47,
+            74,
+            48
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_25": [
+            75,
+            18,
+            75,
+            96
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_26": [
+            76,
+            26,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_27": [
+            76,
+            30,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_28": [
+            76,
+            30,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_29": [
+            76,
+            30,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_30": [
+            76,
+            30,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_31": [
+            76,
+            30,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_32": [
+            76,
+            30,
+            76,
+            50
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_33": [
+            76,
+            39,
+            76,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_34": [
+            76,
+            45,
+            76,
+            46
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_35": [
+            76,
+            48,
+            76,
+            49
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_36": [
+            77,
+            18,
+            77,
+            93
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_1": [
+            81,
+            15,
+            81,
+            90
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_2": [
+            81,
+            15,
+            81,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_3": [
+            81,
+            15,
+            81,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_4": [
+            81,
+            15,
+            81,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_5": [
+            81,
+            15,
+            81,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1is_seat_free__mutmut_6": [
+            81,
+            64,
+            81,
+            70
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1available_seats__mutmut_1": [
+            84,
+            63,
+            84,
+            69
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_1": [
+            87,
+            11,
+            87,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_2": [
+            87,
+            15,
+            87,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_3": [
+            87,
+            15,
+            87,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_4": [
+            87,
+            15,
+            87,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_5": [
+            87,
+            15,
+            87,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_6": [
+            88,
+            18,
+            88,
+            105
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_7": [
+            89,
+            11,
+            89,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_8": [
+            89,
+            15,
+            89,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_9": [
+            89,
+            15,
+            89,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_10": [
+            89,
+            15,
+            89,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_11": [
+            89,
+            15,
+            89,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_12": [
+            90,
+            18,
+            90,
+            84
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_13": [
+            91,
+            8,
+            91,
+            44
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1cancel_seat__mutmut_1": [
+            94,
+            8,
+            94,
+            48
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_1": [
+            105,
+            11,
+            105,
+            41
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_2": [
+            106,
+            18,
+            106,
+            80
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1total_price__mutmut_1": [
+            109,
+            15,
+            109,
+            53
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_1": [
+            115,
+            8,
+            115,
+            51
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_2": [
+            116,
+            8,
+            116,
+            55
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_3": [
+            117,
+            8,
+            117,
+            35
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_4": [
+            117,
+            34,
+            117,
+            35
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_5": [
+            118,
+            8,
+            118,
+            37
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_6": [
+            118,
+            36,
+            118,
+            37
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_1": [
+            121,
+            8,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_2": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_3": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_4": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_5": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_6": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_7": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_8": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_9": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_10": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_11": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_12": [
+            128,
+            8,
+            128,
+            60
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_13": [
+            129,
+            8,
+            129,
+            36
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_14": [
+            129,
+            8,
+            129,
+            36
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_15": [
+            129,
+            35,
+            129,
+            36
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_1": [
+            133,
+            24,
+            133,
+            30
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_2": [
+            134,
+            18,
+            134,
+            84
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1list_screenings__mutmut_1": [
+            138,
+            15,
+            138,
+            46
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_1": [
+            142,
+            8,
+            142,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_2": [
+            142,
+            20,
+            142,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_3": [
+            144,
+            26,
+            144,
+            40
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_4": [
+            145,
+            18,
+            145,
+            71
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_5": [
+            145,
+            37,
+            145,
+            70
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_6": [
+            145,
+            37,
+            145,
+            70
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_7": [
+            145,
+            37,
+            145,
+            70
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_8": [
+            148,
+            15,
+            148,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_9": [
+            148,
+            19,
+            148,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_10": [
+            148,
+            19,
+            148,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_11": [
+            148,
+            19,
+            148,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_12": [
+            148,
+            19,
+            148,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_13": [
+            149,
+            22,
+            149,
+            114
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_14": [
+            150,
+            15,
+            150,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_15": [
+            150,
+            19,
+            150,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_16": [
+            150,
+            19,
+            150,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_17": [
+            150,
+            19,
+            150,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_18": [
+            150,
+            19,
+            150,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_19": [
+            151,
+            22,
+            151,
+            88
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_20": [
+            153,
+            8,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_21": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_22": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_23": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_24": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_25": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_26": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_27": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_28": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_29": [
+            161,
+            12,
+            161,
+            45
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_30": [
+            161,
+            12,
+            161,
+            45
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_31": [
+            161,
+            12,
+            161,
+            45
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_32": [
+            161,
+            12,
+            161,
+            45
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_33": [
+            163,
+            8,
+            163,
+            68
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_34": [
+            164,
+            8,
+            164,
+            38
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_35": [
+            164,
+            8,
+            164,
+            38
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_36": [
+            164,
+            37,
+            164,
+            38
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_1": [
+            168,
+            8,
+            168,
+            66
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_2": [
+            168,
+            22,
+            168,
+            66
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_3": [
+            168,
+            22,
+            168,
+            66
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_4": [
+            168,
+            22,
+            168,
+            66
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_5": [
+            169,
+            23,
+            169,
+            25
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_6": [
+            170,
+            18,
+            170,
+            93
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_7": [
+            172,
+            12,
+            172,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_8": [
+            172,
+            12,
+            172,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_9": [
+            172,
+            12,
+            172,
+            56
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_10": [
+            172,
+            12,
+            172,
+            56
+        ]
+    },
+    "removed_span_by_key": {
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_2": [
+            55,
+            41,
+            55,
+            54
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_4": [
+            55,
+            41,
+            55,
+            54
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_9": [
+            55,
+            74,
+            55,
+            96
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Room\u01c1all_seats__mutmut_11": [
+            55,
+            74,
+            55,
+            96
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_2": [
+            69,
+            40,
+            69,
+            74
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_25": [
+            75,
+            40,
+            75,
+            95
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1__post_init____mutmut_36": [
+            77,
+            40,
+            77,
+            92
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_6": [
+            88,
+            40,
+            88,
+            104
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_12": [
+            90,
+            40,
+            90,
+            83
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1reserve_seat__mutmut_13": [
+            91,
+            32,
+            91,
+            43
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Screening\u01c1cancel_seat__mutmut_1": [
+            94,
+            36,
+            94,
+            47
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1Reservation\u01c1__post_init____mutmut_2": [
+            106,
+            39,
+            106,
+            79
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_1": [
+            115,
+            49,
+            115,
+            51
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1__init____mutmut_2": [
+            116,
+            53,
+            116,
+            55
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_1": [
+            121,
+            20,
+            127,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_2": [
+            122,
+            12,
+            122,
+            48
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1add_screening__mutmut_7": [
+            122,
+            12,
+            122,
+            48
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1get_screening__mutmut_2": [
+            134,
+            41,
+            134,
+            83
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1list_screenings__mutmut_1": [
+            138,
+            20,
+            138,
+            45
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_1": [
+            142,
+            20,
+            142,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_13": [
+            149,
+            44,
+            149,
+            113
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_19": [
+            151,
+            44,
+            151,
+            87
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_20": [
+            153,
+            22,
+            158,
+            9
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_21": [
+            154,
+            12,
+            154,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1make_reservation__mutmut_25": [
+            154,
+            12,
+            154,
+            52
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_1": [
+            168,
+            22,
+            168,
+            66
+        ],
+        "tests.cinema_ticket_reservation.x\u01c1CinemaSystem\u01c1cancel_reservation__mutmut_6": [
+            170,
+            43,
+            170,
+            92
+        ]
+    }
+}

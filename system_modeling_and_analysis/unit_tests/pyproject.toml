@@ -1,0 +1,7 @@
+[tool.mutmut]
+source_paths = ["tests/cinema_ticket_reservation.py"]
+tests_dir = ["tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["mutants"]
