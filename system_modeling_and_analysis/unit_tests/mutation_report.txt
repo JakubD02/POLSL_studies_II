@@ -1,3 +1,16 @@
+⠋ Generating mutants
+    done in 241ms (1 files mutated, 0 ignored, 0 unmodified)
+    Warning: 6 dependency file(s) changed since the last full run: system_modeling_and_analysis/unit_tests/mutants/mutmut-stats.json, system_modeling_and_analysis/unit_tests/mutants/pyproject.toml, system_modeling_and_analysis/unit_tests/mutants/tests/cinema_ticket_reservation.py.meta, system_modeling_and_analysis/unit_tests/mutants/tests/cinema_ticket_reservation.py.spans, system_modeling_and_analysis/unit_tests/mutation_report.txt, system_modeling_and_analysis/unit_tests/pyproject.toml
+    These cannot be tracked for behavioral changes, so cached results were kept.
+    If the changes affect your tests, delete the mutants/ directory or set on_dependency_change = "rerun".
+⠙ Listing all tests 
+⠹ Running clean tests
+    done
+
+    done
+Running mutation testing
+⠸ 163/163  🎉 138 🫥 0  ⏰ 0  🤔 0  🙁 25  🔇 0  🧙 0
+0.00 mutations/second
     tests.cinema_ticket_reservation.xǁRoomǁ__post_init____mutmut_4: survived
     tests.cinema_ticket_reservation.xǁRoomǁ__post_init____mutmut_5: survived
     tests.cinema_ticket_reservation.xǁRoomǁ__post_init____mutmut_10: survived
